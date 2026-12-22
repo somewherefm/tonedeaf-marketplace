@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:00:00Z",
+  "updated_at": "2026-12-22T07:35:00Z",
   "items": [
     {
       "id": "solarized-tui",
@@ -16,6 +16,70 @@
       "api_version": 1,
       "base_layout": "tui",
       "tags": ["tui", "solarized", "light", "dark"],
+      "repo_url": "https://github.com/somewherefm/tonedeaf-marketplace"
+    },
+    {
+      "id": "spotify-tui",
+      "name": "Spotify TUI",
+      "author": "tonedeaf",
+      "version": "1.2.0",
+      "description": "Text-first terminal layout inspired by spotify-tui and Spicetify text with 7 classic colour schemes.",
+      "type": "skin",
+      "download_url": "https://github.com/somewherefm/tonedeaf-marketplace/releases/download/spotify-tui-v1.2.0/spotify-tui.tdskin",
+      "sha256": "69f229de454621ac5c672588b694d0afec8bee129d7aa5499aabf2cd7aecdd56",
+      "size": 1448,
+      "min_app_version": "1.4.0",
+      "api_version": 1,
+      "base_layout": "tui",
+      "tags": ["tui", "terminal", "rose-pine", "gruvbox", "catppuccin", "tokyo-night", "nord", "dracula"],
+      "repo_url": "https://github.com/somewherefm/tonedeaf-marketplace"
+    },
+    {
+      "id": "cupid-retro",
+      "name": "Cupid Retro",
+      "author": "tonedeaf",
+      "version": "1.0.0",
+      "description": "Auraloom-inspired retro pixel desktop window layout with tactile 3D transport buttons, star seek bar, and 4 classic OS schemes.",
+      "type": "skin",
+      "download_url": "https://github.com/somewherefm/tonedeaf-marketplace/releases/download/cupid-retro-v1.0.0/cupid-retro.tdskin",
+      "sha256": "b72c2128c79844c301a67bd68770c3bb65c68e93dad6246192b1ef5a39df95c7",
+      "size": 2024,
+      "min_app_version": "1.4.0",
+      "api_version": 1,
+      "base_layout": "retro-window",
+      "tags": ["retro", "window", "pixel", "cupid", "win98", "platinum", "crt"],
+      "repo_url": "https://github.com/somewherefm/tonedeaf-marketplace"
+    },
+    {
+      "id": "online-radio",
+      "name": "Online Radio",
+      "author": "tonedeaf",
+      "version": "1.3.0",
+      "description": "Browse and stream live internet radio stations via Radio-Browser.info with live ICY metadata, favourites, and isolated history.",
+      "type": "plugin",
+      "download_url": "https://github.com/somewherefm/tonedeaf-marketplace/releases/download/online-radio-v1.3.0/online-radio.tdplugin",
+      "sha256": "88163f3cfa99f34e2858bd23157d1ed02d20f48cb6f61aec5846e4ba55acba8f",
+      "size": 489,
+      "min_app_version": "1.4.0",
+      "api_version": 1,
+      "module": "online-radio",
+      "tags": ["radio", "streaming", "icy"],
+      "repo_url": "https://github.com/somewherefm/tonedeaf-marketplace"
+    },
+    {
+      "id": "cd-experience",
+      "name": "CD Shelf & Visualizer",
+      "author": "tonedeaf",
+      "version": "1.0.0",
+      "description": "Adds a wooden spine-out CD Shelf view in Albums, a clickable spinning CD with flip-to-data-side, and a live album-colored audio visualizer in Fullscreen Now Playing.",
+      "type": "plugin",
+      "download_url": "https://github.com/somewherefm/tonedeaf-marketplace/releases/download/cd-experience-v1.0.0/cd-experience.tdplugin",
+      "sha256": "baf98505e3826b1ec23180bae40d884d2c72018e7c989b0ef1115c104dc9a3af",
+      "size": 423,
+      "min_app_version": "1.4.0",
+      "api_version": 1,
+      "module": "cd-experience",
+      "tags": ["cd", "shelf", "visualizer", "now-playing"],
       "repo_url": "https://github.com/somewherefm/tonedeaf-marketplace"
     }
   ]
